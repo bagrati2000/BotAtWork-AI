@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bot@Work - Career Conversation Simulation</title>
+    <meta name="description" content="AI-powered simulation platform for practicing workplace promotion and negotiation conversations." />
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link href="css/style.css" rel="stylesheet"/>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Anchor for navbar -->
+<div id="top"></div>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+            <img src="assets/images/logo-naowork.png" alt="Bot@Work" width="64" height="64">
+            <span class="fw-bold">Bot@Work</span>
+        </a>
+
+        <!-- Toggler -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3 py-3 py-lg-0">
+                <li class="nav-item"><a class="nav-link" href="#top">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#market">Job Market</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#complexity">Why Complex</a></li>
+            </ul>
+
+            <a class="btn btn-primary btn-sm ms-lg-2" href="#simulation">
+                Start Simulation
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-section py-5">
+    <div class="container">
+        <div class="row align-items-center gy-5">
+
+            <!-- Left: Text -->
+            <div class="col-12 col-lg-6">
+                <h1 class="hero-title mb-3">
+                    Practice Career<br/>
+                    Conversations in<br/>
+                    a Dynamic Job<br/>
+                    Market
+                </h1>
+
+                <p class="hero-subtitle mb-4">
+                    AI-powered simulation platform for mastering promotion and negotiation dialogue.
+                </p>
+
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <a href="#simulation" class="btn btn-primary hero-btn px-4 py-3">
+                        Start Simulation
+                    </a>
+                </div>
+
+                <div class="hero-footnote d-flex align-items-center gap-2">
+                    <span class="hero-dot"></span>
+                    <small class="text-muted">
+                        Developed at Holon Institute of Technology (HIT)
+                    </small>
+                </div>
+            </div>
+
+            <!-- Right: Image Card -->
+            <div class="col-12 col-lg-6">
+                <div class="hero-card position-relative mx-auto">
+
+                    <img class="img-fluid hero-card-img"
+                         src="assets/images/hero-nao.png"
+                         alt="Bot@Work" />
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- JOB MARKET -->
+<section id="market" class="section-market py-5 py-lg-6">
+    <div class="container">
+
+        <h2 class="section-title mb-4 mb-lg-5">
+            The Job Market Is No Longer Linear
+        </h2>
+
+        <div class="market-list">
+
+            <article class="market-item d-flex align-items-start gap-3 p-4">
+                <div class="market-icon">
+                    <img src="assets/icons/icon-paths.svg" alt="" aria-hidden="true">
+                </div>
+                <div>
+                    <h3 class="market-item-title mb-1">Dynamic Career Paths</h3>
+                    <p class="market-item-text mb-0">
+                        Traditional career ladders are evolving into flexible, multi-directional trajectories.
+                    </p>
+                </div>
+            </article>
+
+            <article class="market-item d-flex align-items-start gap-3 p-4">
+                <div class="market-icon">
+                    <img src="assets/icons/icon-uncertainty.svg" alt="" aria-hidden="true">
+                </div>
+                <div>
+                    <h3 class="market-item-title mb-1">Organizational Uncertainty</h3>
+                    <p class="market-item-text mb-0">
+                        Rapid market changes require continuous adaptation and strategic positioning.
+                    </p>
+                </div>
+            </article>
+
+            <article class="market-item d-flex align-items-start gap-3 p-4">
+                <div class="market-icon">
+                    <img src="assets/icons/icon-initiative.svg" alt="" aria-hidden="true">
+                </div>
+                <div>
+                    <h3 class="market-item-title mb-1">Need for Personal Initiative</h3>
+                    <p class="market-item-text mb-0">
+                        Career advancement increasingly depends on proactive self-advocacy and negotiation.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section-skills py-5 py-lg-6">
+    <div class="container">
+        <div class="row align-items-start gy-5">
+
+            <div class="col-12 col-lg-6">
+                <h2 class="section-title display-6 mb-3">Career Growth Is a Skill</h2>
+
+                <p class="skills-lead mb-0">
+                    Effective career self-management requires mastering key communication competencies
+                    that enable professionals to articulate value, navigate complex organizational dynamics,
+                    and advocate strategically for advancement.
+                </p>
+            </div>
+
+            <div class="col-12 col-lg-6">
+                <div class="skills-list d-grid gap-4">
+
+                    <div class="skill-item d-flex align-items-start gap-3">
+                        <div class="skill-icon">
+                            <img src="assets/icons/mic.svg" alt="" aria-hidden="true">
+                        </div>
+                        <div>
+                            <h3 class="skill-title mb-1">Voice Enactment</h3>
+                            <p class="skill-text mb-0">
+                                Articulate your achievements and aspirations with confidence and clarity in professional settings.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="skill-item d-flex align-items-start gap-3">
+                        <div class="skill-icon">
+                            <img src="assets/icons/target.svg" alt="" aria-hidden="true">
+                        </div>
+                        <div>
+                            <h3 class="skill-title mb-1">Value Framing</h3>
+                            <p class="skill-text mb-0">
+                                Position your contributions strategically by aligning them with organizational goals and priorities.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="skill-item d-flex align-items-start gap-3">
+                        <div class="skill-icon">
+                            <img src="assets/icons/shield.svg" alt="" aria-hidden="true">
+                        </div>
+                        <div>
+                            <h3 class="skill-title mb-1">Handling Objections</h3>
+                            <p class="skill-text mb-0">
+                                Navigate resistance and counterarguments with structured, evidence-based responses.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY COMPLEX -->
+<section id="complexity" class="section-complex py-5 py-lg-6">
+    <div class="container">
+
+        <h2 class="complex-title text-center mb-5">
+            Why Promotion Conversations Are Complex
+        </h2>
+
+        <div class="complex-timeline position-relative">
+            <div class="complex-line" aria-hidden="true"></div>
+
+            <div class="row text-center gy-5">
+
+                <div class="col-12 col-lg-4 position-relative">
+                    <div class="complex-node mx-auto">
+                        <img src="assets/icons/scale.svg" alt="" aria-hidden="true" />
+                    </div>
+
+                    <h3 class="complex-item-title mt-4 mb-2">Power Asymmetry</h3>
+                    <p class="complex-item-text mb-0">
+                        Navigating hierarchical dynamics while maintaining authentic professional voice.
+                    </p>
+
+                    <div class="complex-arrow d-none d-lg-block" aria-hidden="true">→</div>
+                </div>
+
+                <div class="col-12 col-lg-4 position-relative">
+                    <div class="complex-node mx-auto">
+                        <img src="assets/icons/alert.svg" alt="" aria-hidden="true" />
+                    </div>
+
+                    <h3 class="complex-item-title mt-4 mb-2">Fear of Rejection</h3>
+                    <p class="complex-item-text mb-0">
+                        Overcoming psychological barriers that prevent initiating critical conversations.
+                    </p>
+
+                    <div class="complex-arrow d-none d-lg-block" aria-hidden="true">→</div>
+                </div>
+
+                <div class="col-12 col-lg-4 position-relative">
+                    <div class="complex-node mx-auto">
+                        <img src="assets/icons/question.svg" alt="" aria-hidden="true" />
+                    </div>
+
+                    <h3 class="complex-item-title mt-4 mb-2">Ambiguity</h3>
+                    <p class="complex-item-text mb-0">
+                        Managing unclear expectations and implicit organizational criteria for advancement.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SIMULATION -->
+<section id="simulation" class="section-sim py-5 py-lg-6">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="section-title mb-2">Practice with AI-Powered Simulations</h2>
+            <p class="section-subtitle mb-0">
+                Experience realistic promotion conversations with instant, evidence-based feedback
+            </p>
+        </div>
+
+        <div class="sim-card mx-auto">
+            <!-- Header / Progress -->
+            <div class="sim-header">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                    <small id="simStepLabel" class="sim-step">Stage 1 of 4</small>
+                    <small id="simPercentLabel" class="sim-percent">0%</small>
+                </div>
+
+                <div class="progress sim-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                    <div id="simProgressBar" class="progress-bar sim-progress-bar" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <hr class="sim-divider" />
+
+            <div class="sim-body">
+
+                <!-- Chat history (keeps previous messages) -->
+                <div id="chatHistory" class="sim-chat-history" aria-live="polite"></div>
+
+                <!-- STAGE 1 -->
+                <div id="stage1" class="sim-question mt-4">
+                    <h3 class="sim-question-title mb-2">Stage 1 — Framing the Situation</h3>
+                    <p class="text-muted mb-4">
+                        Bot@Work will explain the process. Then you will answer 5 quiz questions and continue to the role-play.
+                    </p>
+                    <button id="btnStage1Continue" class="btn btn-primary" type="button">Continue</button>
+                </div>
+
+                <!-- STAGE 2 FORM -->
+                <div id="stage2Form" class="sim-question mt-4 d-none">
+                    <h3 class="sim-question-title mb-3">Stage 2 — Goal & Strategy</h3>
+
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <label class="form-label fw-bold">Target Role</label>
+                            <input id="targetRole" class="form-control" type="text" placeholder="e.g., Team Lead" />
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label fw-bold">Achievements / Results (2–3)</label>
+                            <textarea id="achievements" class="form-control" rows="3"
+                                      placeholder="One per line. Use measurable results, not effort."></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label fw-bold">Requested Next Step</label>
+                            <input id="nextStepRequest" class="form-control" type="text"
+                                   placeholder="e.g., agree on criteria and a review date in 6 weeks" />
+                        </div>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <div class="mb-3">
+                        <div class="fw-bold mb-2">3 principles before the role-play:</div>
+                        <ol class="mb-0">
+                            <li>Present contribution as results, not only effort.</li>
+                            <li>Make a clear, direct ask.</li>
+                            <li>Keep the dialogue even under doubt or delay.</li>
+                        </ol>
+                    </div>
+
+                    <button id="btnStartQuiz" class="btn btn-primary" type="button">
+                        Start Quiz (5 Questions)
+                    </button>
+                </div>
+
+                <!-- STAGE 2 QUIZ -->
+                <div id="stage2Quiz" class="sim-question mt-4 d-none">
+
+                    <!-- DALL·E image -->
+                    <div class="sim-illustration mb-3">
+                        <img id="questionImage" class="sim-illustration-img d-none" alt="Question illustration" />
+                    </div>
+
+                    <!-- Question text -->
+                    <h3 id="questionText" class="sim-question-title mb-3">Loading question...</h3>
+
+                    <!-- Options rendered by JS -->
+                    <div id="optionsList" class="sim-options d-grid gap-3"></div>
+
+                    <div id="simFeedback" class="sim-feedback d-none mt-4" role="status"></div>
+
+                    <div class="d-flex gap-2 mt-4">
+                        <button id="btnSubmit" class="btn btn-primary" type="button">Submit</button>
+                        <button id="btnNext" class="btn btn-outline-primary d-none" type="button">Next</button>
+                    </div>
+                </div>
+
+                <!-- STAGE 3 CHAT -->
+                <div id="stage3Chat" class="sim-question mt-4 d-none">
+                    <h3 class="sim-question-title mb-3">Stage 3 — Live Role-Play (Manager)</h3>
+
+                    <div class="input-group">
+                        <input id="chatInput" type="text" class="form-control" placeholder="Type your message..." />
+                        <button id="btnSendChat" class="btn btn-primary" type="button">Send</button>
+                    </div>
+
+                    <div class="d-flex gap-2 mt-4">
+                        <button id="btnEndSimulation" class="btn btn-outline-primary" type="button">
+                            End & Go to Feedback
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STAGE 4 FEEDBACK -->
+                <div id="stage4Feedback" class="sim-question mt-4 d-none">
+                    <h3 class="sim-question-title mb-3">Stage 4 — Summary & Feedback</h3>
+
+                    <p class="text-muted mb-3">Self-rate your performance (1–5):</p>
+
+                    <div class="row g-3">
+                        <div class="col-12 col-md-6">
+                            <label class="form-label fw-bold d-flex justify-content-between">
+                                <span>Clarity of ask</span>
+                                <span class="text-muted"><span id="valClarity">3</span>/5</span>
+                            </label>
+                            <input id="rateClarity" type="range" min="1" max="5" value="3" class="form-range" />
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span>Low</span><span>High</span>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label class="form-label fw-bold d-flex justify-content-between">
+                                <span>Value framing</span>
+                                <span class="text-muted"><span id="valValue">3</span>/5</span>
+                            </label>
+                            <input id="rateValue" type="range" min="1" max="5" value="3" class="form-range" />
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span>Low</span><span>High</span>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label class="form-label fw-bold d-flex justify-content-between">
+                                <span>Handling objections</span>
+                                <span class="text-muted"><span id="valObjections">3</span>/5</span>
+                            </label>
+                            <input id="rateObjections" type="range" min="1" max="5" value="3" class="form-range" />
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span>Low</span><span>High</span>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label class="form-label fw-bold d-flex justify-content-between">
+                                <span>Next step</span>
+                                <span class="text-muted"><span id="valNext">3</span>/5</span>
+                            </label>
+                            <input id="rateNextStep" type="range" min="1" max="5" value="3" class="form-range" />
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span>Low</span><span>High</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-2 mt-4">
+                        <button id="btnGetFeedback" class="btn btn-primary" type="button">Get NAO Feedback</button>
+                        <button id="btnRestart" class="btn btn-outline-primary" type="button">Practice Again</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="footer-naowork py-5">
+    <div class="container">
+        <div class="row align-items-start gy-4">
+
+            <div class="col-12 col-lg-6">
+                <div class="d-flex align-items-start gap-3">
+                    <img
+                            src="assets/images/hit-logo.svg"
+                            alt="Holon Institute of Technology (HIT)"
+                            class="footer-logo"
+                    />
+                    <div>
+                        <div class="footer-brand">Bot@Work</div>
+                        <div class="footer-sub">Academic Innovation Project</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-6 text-lg-end">
+                <div class="footer-copy">© 2026 Holon Institute of Technology</div>
+                <div class="footer-sub">Research-based career development platform</div>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/simulation.js"></script>
+
+</body>
+</html>
