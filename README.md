@@ -10,6 +10,16 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
+
+## 🌐 Live Demo
+
+[Launch the Application – Frontend Demo](https://bagrati2000.github.io/BotAtWork-AI/)
+
+> **Note:** The live demo is a static frontend preview hosted on GitHub Pages. AI-powered features require the ASP.NET Core backend and a valid OpenAI API key.
+>
+> The complete frontend, backend, prompt engineering, and OpenAI integration source code are available in this repository.
+
+
 ## 📖 About the Project
 
 Bot@Work is an AI-powered interactive learning application designed to help employees develop professional communication and career advancement skills through realistic workplace simulations.
