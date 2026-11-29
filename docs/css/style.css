@@ -1,0 +1,477 @@
+/* HERO */
+.hero-section {
+  background: #ffffff;
+}
+
+.hero-title {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1.05;
+  color: #111827;
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+}
+
+.hero-subtitle {
+  color: #6b7280;
+  max-width: 520px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.hero-footnote .hero-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #27c4b6;
+  display: inline-block;
+}
+
+.hero-card {
+  width: min(520px, 100%);
+  aspect-ratio: 1 / 1;
+  border-radius: 28px;
+  background: #2f6fb2;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.hero-card-img {
+  max-width: 78%;
+  height: auto;
+}
+
+/* Floating buttons */
+.hero-float {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+  display: grid;
+  place-items: center;
+}
+
+.hero-float-top {
+  top: 18px;
+  right: 18px;
+}
+
+.hero-float-bottom {
+  bottom: 18px;
+  left: 18px;
+}
+
+.hero-float-icon {
+  font-size: 22px;
+}
+/* Section base */
+.py-lg-6 { /* custom spacing like figma */
+  /* bootstrap doesn't have py-lg-6, we define it */
+}
+@media (min-width: 992px) {
+  .py-lg-6 { padding-top: 4rem !important; padding-bottom: 4rem !important; }
+}
+
+.section-market {
+  background: #f6f9fc; /* light bluish gray like figma */
+}
+
+.section-title {
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  color: #111827;
+}
+
+/* Market list */
+.market-list {
+  position: relative;
+  display: grid;
+  gap: 18px;
+}
+
+/* Left vertical line */
+.market-list::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  bottom: 14px;
+  width: 3px;
+  background: #1f4f8f; /* deep blue */
+  border-radius: 999px;
+}
+
+/* Card */
+.market-item {
+  background: #ffffff;
+  border-radius: 14px;
+  margin-left: 18px; /* space from the left line */
+  box-shadow: 0 10px 22px rgba(16, 24, 40, 0.06);
+}
+
+/* Icon box */
+.market-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.market-icon img {
+  width: 42px;
+  height: 42px;
+  display: block;
+}
+
+.market-item-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin: 0;
+  color: #111827;
+}
+
+.market-item-text {
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 70ch;
+}
+
+.section-skills {
+  background: #ffffff;
+}
+
+.skills-lead {
+  color: #6b7280;
+  line-height: 1.8;
+  max-width: 58ch;
+  font-size: 1.05rem;
+}
+
+.skills-list {
+  max-width: 520px;
+  margin-left: auto; /* right side aligned like figma */
+}
+
+.skill-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.skill-icon img {
+  width: 42px;
+  height: 42px;
+  display: block;
+}
+
+.skill-title {
+  font-weight: 800;
+  color: #111827;
+  font-size: 1.15rem;
+}
+
+.skill-text {
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+.section-complex {
+  background: #141f2b; /* dark navy */
+  color: #ffffff;
+}
+
+.complex-title {
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  color: #ffffff;
+}
+
+.complex-timeline {
+  padding-top: 12px;
+}
+
+/* line behind nodes */
+.complex-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 86px;              /* aligns with center of circles */
+  height: 2px;
+  background: rgba(255,255,255,0.18);
+}
+
+/* blue circles */
+.complex-node {
+  width: 100px;
+  height: 100px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 18px 35px rgba(0,0,0,0.28);
+}
+
+.complex-node img {
+  width: 100px;
+  height: 100px;
+  display: block;
+}
+
+/* titles/text */
+.complex-item-title {
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+.complex-item-text {
+  color: rgba(255,255,255,0.70);
+  line-height: 1.7;
+  max-width: 34ch;
+  margin: 0 auto;
+}
+
+/* arrows */
+.complex-arrow {
+  position: absolute;
+  top: 78px;
+  right: -10px;
+  font-size: 26px;
+  color: rgba(255,255,255,0.35);
+}
+
+/* mobile: hide line because stacked layout */
+@media (max-width: 991.98px) {
+  .complex-line { display: none; }
+  .complex-arrow { display: none !important; }
+}
+
+.section-sim {
+  background: #F5F7FA; /* same neutral bg */
+}
+
+.section-subtitle {
+  color: #6b7280;
+  max-width: 70ch;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Main card */
+.sim-card {
+  max-width: 980px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 22px 45px rgba(16, 24, 40, 0.14);
+  overflow: hidden;
+}
+
+/* Header */
+.sim-header {
+  padding: 18px 22px;
+  background: #ffffff;
+}
+
+.sim-step {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.sim-percent {
+  color: #2f6fb2;
+  font-weight: 700;
+}
+
+.sim-progress {
+  height: 10px;
+  background: #edf2f7;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.sim-progress-bar {
+  background: #33c3bd; /* teal */
+  border-radius: 999px;
+}
+
+.sim-divider {
+  margin: 0;
+  border-top: 1px solid #eef2f6;
+}
+
+/* Body */
+.sim-body {
+  padding: 26px 26px 30px;
+  background: #f8fafc;
+}
+
+/* Chat bubbles */
+.sim-chat {
+  display: grid;
+  gap: 18px;
+}
+
+.sim-bubble {
+  max-width: 520px;
+  border-radius: 14px;
+  padding: 16px 18px;
+  border: 1px solid #e6edf5;
+}
+
+.sim-bubble-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #2f6fb2;
+}
+
+.sim-bubble-text {
+  color: #111827;
+  line-height: 1.55;
+}
+
+.sim-bubble-manager {
+  background: #eaf3ff;
+  border-color: #d9e9ff;
+}
+
+.sim-bubble-user {
+  background: #ffffff;
+}
+
+/* Question area */
+.sim-question {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e6edf5;
+  padding: 18px 18px 16px;
+}
+
+.sim-question-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+/* Options */
+.sim-option {
+  width: 100%;
+  text-align: left;
+  padding: 16px 16px;
+  border-radius: 12px;
+  border: 1px solid #e6edf5;
+  background: #ffffff;
+  color: #111827;
+  font-weight: 600;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.sim-option:hover {
+  border-color: #c9d9ee;
+  background: #fbfdff;
+}
+
+.sim-option-selected {
+  border: 2px solid #33c3bd;
+  background: #f1fffd;
+}
+
+/* Feedback placeholder */
+.sim-feedback {
+  border-radius: 12px;
+  padding: 14px 14px;
+  border: 1px solid #e6edf5;
+  background: #fbfdff;
+}
+
+/* Responsive tweaks */
+@media (max-width: 575.98px) {
+  .sim-body { padding: 18px; }
+  .sim-header { padding: 16px 18px; }
+  .sim-bubble { max-width: 100%; }
+}
+
+.footer-naowork {
+  background: #141f2b; /* same as dark section */
+  color: rgba(255,255,255,0.85);
+}
+
+.footer-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.footer-brand {
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+.footer-copy {
+  font-weight: 700;
+  color: rgba(255,255,255,0.9);
+}
+
+.footer-sub {
+  color: rgba(255,255,255,0.55);
+  line-height: 1.5;
+}
+
+.sim-illustration {
+  width: 100%;
+  display: grid;
+  place-items: center;
+}
+
+.sim-illustration-img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 12px;
+  border: 1px solid #e6edf5;
+  background: #ffffff;
+}
+
+@media (max-width: 991.98px) {
+  .hero-section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+
+  .hero-title { text-align: center; }
+  .hero-subtitle { text-align: center; margin-left: auto; margin-right: auto; }
+
+  .hero-btn { width: 100%; justify-content: center; }
+
+  .hero-card { width: min(420px, 100%); border-radius: 22px; }
+  .hero-card-img { max-width: 82%; }
+}
+@media (max-width: 575.98px) {
+  .hero-card { width: 100%; border-radius: 18px; }
+  .hero-float { width: 48px; height: 48px; border-radius: 12px; }
+  .hero-float-top { top: 12px; right: 12px; }
+  .hero-float-bottom { bottom: 12px; left: 12px; }
+}
+
+.sim-chat-history{
+  display: grid;
+  gap: 18px;
+  max-height: 340px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.sim-chat-history::-webkit-scrollbar { width: 8px; }
+.sim-chat-history::-webkit-scrollbar-thumb{
+  background: #d7e2ef;
+  border-radius: 999px;
+}
